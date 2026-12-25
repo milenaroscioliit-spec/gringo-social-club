@@ -99,7 +99,7 @@ header .btn{--b:var(--v);--t:#fff;min-height:46px;padding:0 22px}
 /* CONTATOS DO CLUBE: preencha aqui e o site inteiro passa a usar.
    pedidos: endereco do app da web do Google (termina em /exec).
    whatsapp: numero para parceiros, so numeros, com 55 e DDD. instagram: sem o @. */
-const CLUB={pedidos:'',whatsapp:'',instagram:'thegringosocialclub',email:''};
+const CLUB={pedidos:'https://script.google.com/macros/s/AKfycbyJmOW9dUr1VC4ThilnRCfzy6S8W8DiFW8EAuC4VGsIBYx-bo5MagRq44HtEhsjzaWGGg/exec',whatsapp:'',instagram:'thegringosocialclub',email:''};
 const $=i=>document.getElementById(i);
 const add=(p,t,h,c)=>{const a=document.createElement('a');a.textContent=t;a.href=h;a.target='_blank';a.rel='noopener';if(c)a.className=c;p.append(a);return a};
 const wa=t=>'https://wa.me/'+CLUB.whatsapp+'?text='+encodeURIComponent(t);
